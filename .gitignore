@@ -1,0 +1,35 @@
+# レンズデータ（設計データを含むため、公開しない）
+*.zos
+*.zmx
+*.zda
+*.seq
+*.len
+
+# 会社のテンプレートと出力した資料
+*.pptx
+*.potx
+*.potm
+*.pot
+*.thmx
+*.xlsx
+
+# メーカーの硝材カタログ（再配布の可否が未確認）
+*.agf
+*.AGF
+
+# このPCだけの設定
+settings.json
+*.lnk
+*.log
+
+# ビルドしたもの
+/dist/
+/_build/
+__pycache__/
+*.pyc
+*.tmp
+
+# OS・同期ソフト
+desktop.ini
+Thumbs.db
+.dropbox*
